@@ -4,7 +4,7 @@
 Source: coordinator runthrough 2026-09-28. User decision (2026-09-28): fix all, remove local-only.
 Base revision: HEAD 5aee0f6 plus the coordinator's UNCOMMITTED cleanup in the same checkout.
   Preserve those changes. No git commands that change state (no add/commit/stash/checkout/reset).
-Checkout: /home/injun/projects/wispr_clone (one writer at a time). Paths relative to backend_dev/.
+Checkout: /home/injun/projects/Dictation (one writer at a time). Paths relative to backend_dev/.
 Paired order: WO-fix-v0-backend.md (backend halves of items 3 and 5).
 Authorization: no commits, pushes, PRs, installs, npm packages or downloads.
 

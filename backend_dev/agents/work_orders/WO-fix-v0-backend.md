@@ -5,7 +5,7 @@ Source: coordinator runthrough 2026-09-28 (dead-code/outdated-comment pass + ind
 User decision (2026-09-28): fix bugs 1–4 and 6–10, remove local-only (item 5); tests first.
 Base revision: HEAD 5aee0f6 plus the coordinator's UNCOMMITTED cleanup in the same checkout.
   Preserve those changes. No git commands that change state (no add/commit/stash/checkout/reset).
-Checkout / worktree: /home/injun/projects/wispr_clone (one writer at a time; the coordinator
+Checkout / worktree: /home/injun/projects/Dictation (one writer at a time; the coordinator
   hands over the turn). Paths below are relative to backend_dev/.
 Paired order: WO-fix-v0-web.md (web half of items 3 and 5). T-WEB-008 (messages.js mirrors
   util/error_messages.py) stays red between Luna's backend turn and Luna's web turn; expected.

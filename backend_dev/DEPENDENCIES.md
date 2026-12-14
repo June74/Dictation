@@ -1,4 +1,4 @@
-# Wispr Clone — Dependency and Setup Decisions
+# Dictation — Dependency and Setup Decisions
 
 Status: **planning only**. Companion to [CODEMAP.md](CODEMAP.md). No packages, models, environments, or manifests are created by these documents. Rows marked chosen/removed record dated decisions; the rest are the 2026-09-24 proposals. The installed set is what `pyproject.toml`/`uv.lock` lock. Model targets are **selected** in [the project notes](../research/notes_1.md).
 
