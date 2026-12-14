@@ -1,4 +1,4 @@
-# Wispr Clone — UI demo (final)
+# Dictation — UI demo (final)
 
 Final snapshot: `index_final.html`, `styles_final.css`, `app_final.js`, `waveform_final.js`, `verify_final.mjs`.
 Page screenshots: `../screenshots/`. This folder is self-contained: open `index_final.html` (fonts in `assets/`).

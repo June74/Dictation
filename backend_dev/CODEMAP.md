@@ -1,4 +1,4 @@
-# Wispr Clone — Backend Codemap (Python)
+# Dictation — Backend Codemap (Python)
 
 Status: **planning document** written 2026-09-24 before implementation and amended with dated decision/evidence records (latest 2026-09-27). It does not describe the current code; see the root README.
 

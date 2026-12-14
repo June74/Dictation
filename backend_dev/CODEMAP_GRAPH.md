@@ -1,4 +1,4 @@
-# Wispr Clone — Visual Code Map
+# Dictation — Visual Code Map
 
 Status: **planning only**. These diagrams are drawn from the "Contracts and dependency direction" tables in [CODEMAP.md](CODEMAP.md) §3 and the webview/clipboard/local-model rules in §2, §4, §6 and §7. They do not describe working code; §3 was updated 2026-09-28 for the cloud STT (#35/#36) and the native HUD (#43).
 Solid arrows mean "imports / calls". Dashed arrows are **injected callbacks** wired by `app.py`: the producer calls an interface and never imports the consumer, so they add no import edge.

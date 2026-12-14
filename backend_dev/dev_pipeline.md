@@ -1,4 +1,4 @@
-# Wispr Clone — Backend Development Pipeline (CI/CD + TDD + parallel agents)
+# Dictation — Backend Development Pipeline (CI/CD + TDD + parallel agents)
 
 Status: **planning only**. This document plans how the backend in [CODEMAP.md](CODEMAP.md) gets built, tested, integrated and delivered. No workflow, test or source file exists yet. Every test ID below is **planned**. None has been written or run.
 
@@ -171,7 +171,7 @@ Based on this machine: WSL2 Ubuntu, RTX 5080 visible to WSL, Node 22 and `gh` 2.
 
 ## 4. CI/CD design
 
-All workflows run on GitHub Actions for `github.com/June74/wispr_clone` with `working-directory: backend_dev`. Python 3.12 via `uv` uses the locked environment (`uv sync --locked`), so CI tests exactly the lockfile.
+All workflows run on GitHub Actions for `github.com/June74/Dictation` with `working-directory: backend_dev`. Python 3.12 via `uv` uses the locked environment (`uv sync --locked`), so CI tests exactly the lockfile.
 
 ### 4.1 Test tiers and where they run
 
@@ -388,7 +388,7 @@ CODEMAP slice 0. Disposable scripts under `experiments/` (never imported by `src
 
 | # | Gate | Check | Exit evidence |
 |---|---|---|---|
-| −1.1 | G1 runtime location (**decided:** WSL repo + Windows-local venv) | Windows Python 3.12 + `uv.exe` creates a venv on the Windows disk (`UV_PROJECT_ENVIRONMENT=%LOCALAPPDATA%\wispr_clone\venv`) for the checkout at `\\wsl.localhost\<distro>\home\injun\projects\wispr_clone\backend_dev`; import pywin32, pynput, sounddevice, pywebview; run a trivial pytest | Commands, versions and timings recorded; path or performance problems noted |
+| −1.1 | G1 runtime location (**decided:** WSL repo + Windows-local venv) | Windows Python 3.12 + `uv.exe` creates a venv on the Windows disk (`UV_PROJECT_ENVIRONMENT=%LOCALAPPDATA%\wispr_clone\venv`) for the checkout at `\\wsl.localhost\<distro>\home\injun\projects\Dictation\backend_dev`; import pywin32, pynput, sounddevice, pywebview; run a trivial pytest | Commands, versions and timings recorded; path or performance problems noted |
 | −1.2 | G2 inference (**decided:** transcribe.cpp in-process + LM Studio) | Done 2026-09-24: Voxtral via transcribe.cpp on CUDA with synthetic speech (CODEMAP §7 record). Remaining: LM Studio chat at temperature 0, cancel on disconnect, loopback-only, request logging; real-microphone dictation; STT while LM Studio generates | Free VRAM before and after, peak usage, latency; LAN IP unreachable; no transcript text in LM Studio's logs |
 | −1.3 | G3 native UI | A disposable pywebview HUD shows, updates and hides without taking focus from Notepad and VS Code | Observed focus result per app (human-observed, tier H style) |
 | −1.4 | G4 destination + hybrid delivery | Capture window + tab + field identity; switch away; idle jump back (bring window forward, reselect tab, restore field focus), insert once, restore the user's window; return trigger; clipboard with the 3 exclusion formats; Win+V check | Per app (Devin desktop, including switching inside Devin; Notepad; VS Code; a Chrome/Edge tab): jump allowed? field restored? inserted once? user's window restored? Jump duration; Win+V exclusion observed |

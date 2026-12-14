@@ -1,4 +1,4 @@
-# Wispr Clone
+# Dictation
 
 A personal, Wispr Flow–style voice dictation app for Windows. Press a shortcut, speak, and the
 transcribed (and optionally cleaned-up) text is typed into the window you were in when you started
